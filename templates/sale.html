@@ -1,0 +1,17 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Make Sale</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <h1>Sell Product: {{ product.name }}</h1>
+    <form method="POST">
+        <label>Available: {{ product.quantity }}</label><br>
+        <input type="number" name="quantity" min="1" max="{{ product.quantity }}" required>
+        <button type="submit">Sell</button>
+    </form>
+    <a href="/">Back to Home</a>
+</body>
+</html>
